@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 155" width="360" height="155">
+  <defs>
+    <style>
+      .soft-text {
+        font-family: 'Arial Black', 'Impact', 'Segoe UI', sans-serif;
+        font-weight: 900;
+        font-style: italic;
+        font-size: 46px;
+        fill: #F27B1D;
+        letter-spacing: 2px;
+      }
+      .tech-text {
+        font-family: 'Arial', 'Helvetica Neue', sans-serif;
+        font-weight: 800;
+        font-style: italic;
+        font-size: 38px;
+        fill: #0076C0;
+        letter-spacing: 1.5px;
+      }
+      .ltd-text {
+        font-family: 'Arial', 'Helvetica Neue', sans-serif;
+        font-weight: 800;
+        font-style: italic;
+        font-size: 20px;
+        fill: #F27B1D;
+        letter-spacing: 1px;
+      }
+    </style>
+  </defs>
+
+  
+  <path d="M 105 56 C 145 -8, 285 -5, 345 78 C 280 5, 160 8, 118 62 Z" fill="#0076C0" />
+
+  
+  <path d="M 45 92 C 5 142, 345 145, 330 86 C 355 152, -5 150, 45 92 Z" fill="#F27B1D" />
+
+  
+  <text x="14" y="84" class="soft-text">SOFT</text>
+
+  
+  <polygon points="78,56 81.5,64 90,64.8 83.5,70.2 85.5,78.5 78,74 70.5,78.5 72.5,70.2 66,64.8 74.5,64" fill="#0076C0" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" />
+
+  
+  <text x="166" y="114" class="tech-text">TECH</text>
+
+  
+  <text x="286" y="114" class="ltd-text">LTD</text>
+</svg>
